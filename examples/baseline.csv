@@ -1,0 +1,5 @@
+id,truth,pred,image
+sample-01,cat,cat,cat-01.jpg
+sample-02,dog,cat,dog-02.jpg
+sample-03,bird,bird,bird-03.jpg
+sample-04,dog,cat,dog-04.jpg

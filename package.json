@@ -1,0 +1,8 @@
+{
+  "name": "flipscope",
+  "version": "0.1.0",
+  "private": true,
+  "description": "See what a classifier update fixed and broke.",
+  "scripts": {"test": "node --test tests/core.test.cjs", "demo": "node tools/build-demo.mjs", "start": "node tools/serve.mjs"},
+  "license": "MIT"
+}
