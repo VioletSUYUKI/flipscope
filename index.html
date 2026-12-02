@@ -8,7 +8,7 @@
 <div class="heading"><div><div class="kicker" id="dataset"></div><h1 data-t="title">模型对比</h1><p id="models"></p></div><button id="exportBtn" data-t="export">导出报告 ↗</button></div>
 <div class="metrics" id="metrics"></div>
 <div class="board"><section class="panel classes"><div class="sectionhead"><h2 data-t="byClass">类别变化</h2><span class="mono" id="classCount"></span></div><p class="hint" data-t="pickClass">按真实类别筛选样本</p><div id="classList"></div><div class="legend"><span class="dot red"></span><span data-t="regressed">新增错误</span><span class="dot green"></span><span data-t="corrected">已纠正</span></div></section>
-<section class="panel explorer"><div class="sectionhead"><h2 data-t="examples">样本检查</h2><span class="mono" id="resultCount"></span></div><div id="tabs" class="tabs" role="group" aria-label="Outcomes"></div>
+<section id="sample-explorer" class="panel explorer"><div class="sectionhead"><h2 data-t="examples">样本检查</h2><span class="mono" id="resultCount"></span></div><div id="tabs" class="tabs" role="group" aria-label="Outcomes"></div>
 <div class="filters"><input type="search" id="search" aria-label="Sample ID"><button type="button" id="classFilter" hidden></button></div>
 <div id="gallery" class="gallery"></div><div class="pagination"><button id="prev" aria-label="Previous page">←</button><span id="pageInfo" class="mono"></span><button id="next" aria-label="Next page">→</button></div></section></div>
 <footer><span>FlipScope <b>0.1.0</b></span><span id="credit"></span><button id="demoBtn" data-t="demo">载入示例</button></footer></main>

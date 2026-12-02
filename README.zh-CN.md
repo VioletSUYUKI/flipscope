@@ -1,5 +1,7 @@
 # FlipScope
 
+准确率从 **89.37% 升到 98.00%**，新模型却把哪些原本认对的手写数字判错了？**[打开在线演示，直接看这 12 张图 →](https://violetsuyuki.github.io/flipscope/#sample-explorer)**
+
 **新模型纠正了哪些图片，又把哪些原本正确的图片判错了？** 在浏览器中导入两份预测 CSV，按真实类别查看样本，再把选中的错例导出成可离线打开的 HTML。文件在本机处理。
 
 [English](README.md) · [CSV 示例](examples/) · [数据来源和许可](NOTICE.md)
@@ -8,7 +10,7 @@
 
 ## 打开试用
 
-下载项目 ZIP，完整解压，双击 **index.html**。也可使用构建生成的单文件 **FlipScope.html**。首次打开会直接看到 UCI 手写数字的真实实验，右上角可切换中文或英文。
+离线使用时，[下载 FlipScope.html](https://github.com/VioletSUYUKI/flipscope/releases/latest/download/FlipScope.html)，双击即可打开同一组 UCI 手写数字。右上角可切换中文或英文。
 
 在相同的 1,797 张测试图片上，从最近类中心分类器换到最近邻后，准确率从 **89.37%** 提升到 **98.00%**，其中 **167 张被纠正，12 张新增错误**。点击真实类别可筛选对应图片。
 

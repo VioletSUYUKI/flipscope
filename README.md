@@ -1,5 +1,7 @@
 # FlipScope
 
+Accuracy rose from **89.37% to 98.00%**. Which handwritten digits did the new model start getting wrong? **[Explore all 12 images in the live demo →](https://violetsuyuki.github.io/flipscope/#sample-explorer)**
+
 **See exactly which images a classifier update fixed and which it broke.** Drop two CSVs into a browser, inspect the changes by class, and send a self-contained HTML report to a teammate. Files and thumbnails stay on your device.
 
 [简体中文](README.zh-CN.md) · [CSV examples](examples/) · [Data attribution](NOTICE.md)
@@ -8,7 +10,7 @@
 
 ## Try it
 
-Download this repository as a ZIP, extract it and open **index.html** in Edge, Chrome or Firefox. The demo opens immediately. No installation, server, account or model weights are required. Use **EN / 中文** in the header to switch languages.
+For offline use, [download FlipScope.html](https://github.com/VioletSUYUKI/flipscope/releases/latest/download/FlipScope.html) and open it in Edge, Chrome or Firefox. Use **EN / 中文** in the header to switch languages.
 
 The demo compares nearest centroid against 1-nearest neighbour on **1,797** held-out handwritten digits. The newer classifier fixes **167** predictions and breaks **12** previously correct ones. Overall accuracy rises from **89.37% to 98.00%**. Click a class to narrow the gallery, or select an image by its checkbox to include it in a report. All numbers come from the original UCI train/test split.
 
